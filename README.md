@@ -12,7 +12,7 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=white&labelColor=00e5ff)](https://portfolio-psi-azure-52.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=white&labelColor=00e5ff)](https://portfolio-psi-indol-i737yj7w4c.vercel.app/)
 &nbsp;&nbsp;
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nurlan-mammadli-b6a55b308/)
 &nbsp;&nbsp;
@@ -180,7 +180,7 @@ Fully automated content pipeline — video sourcing, processing, scheduling, pub
 
 **Open to Frontend Developer roles — On-site · Hybrid · Remote**
 
-[nurlanmammadli2@gmail.com](mailto:nurlanmammadli2@gmail.com) · [portfolio-psi-azure-52.vercel.app](https://portfolio-psi-azure-52.vercel.app/)
+[nurlanmammadli2@gmail.com](mailto:nurlanmammadli2@gmail.com) · [portfolio-psi-indol-i737yj7w4c.vercel.app](https://portfolio-psi-indol-i737yj7w4c.vercel.app/)
 
 <br/>
 
