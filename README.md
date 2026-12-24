@@ -6,7 +6,7 @@
   <img alt="Nurlan Mammadli, Frontend Developer" src="https://raw.githubusercontent.com/nurlancoder/nurlancoder/main/light.svg">
 </picture>
 
-[Portfolio](https://portfolio-psi-indol-i737yj7w4c.vercel.app/) &nbsp;·&nbsp;
+[Portfolio](https://nurlan-mammadli.vercel.app/) &nbsp;·&nbsp;
 [LinkedIn](https://www.linkedin.com/in/nurlan-mammadli-b6a55b308/) &nbsp;·&nbsp;
 [Instagram](https://www.instagram.com/nurlan.mmdli/) &nbsp;·&nbsp;
 [LeetCode](https://leetcode.com/u/nurlanhc1/) &nbsp;·&nbsp;
@@ -16,9 +16,9 @@
 
 ## About
 
-Frontend developer from Azerbaijan, building React and TypeScript products at **Bizera** (CRM) and **Teskup** (EdTech). I also study Information Security at Baku Engineering University, so I care about how an interface behaves under attack as much as how it looks.
+Frontend developer from Azerbaijan working with React, Next.js and TypeScript. I have built product interfaces at **Bizera** (CRM) and **Teskup** (EdTech), and I co-run **NV Studio**, a digital product studio. I also study Information Security at Baku Engineering University, so I care about how an interface behaves under attack as much as how it looks.
 
-Outside work I run **NV Studio**, write the **TechFusion** newsletter, and turn code into ASCII art on Instagram.
+In 2026 my team placed in the top 5 of 112 in the cybersecurity track of Digital Challenge Azerbaijan, and KMD (an NEC company) confirmed and fixed a subdomain takeover I reported. I also write the **TechFusion** newsletter and turn code into ASCII art on Instagram.
 
 ## Selected work
 
