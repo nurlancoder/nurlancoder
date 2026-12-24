@@ -31,6 +31,12 @@ In 2026 my team placed in the top 5 of 112 in the cybersecurity track of Digital
 | [**DevLab**](https://github.com/nurlancoder/DevLab-Tasks) | Nine front-end projects, from a booking wizard to a Pong game with an AI opponent | React, Vite, Canvas |
 | [**ASCII Projects**](https://github.com/nurlancoder/ASCII-projects) | Animated roses, koi and butterflies drawn entirely with text characters | Python, JavaScript |
 
+**More code** &nbsp; [react-practice](https://github.com/nurlancoder/react-practice) (hooks, routing, Redux) · [internship-projects](https://github.com/nurlancoder/internship-projects) (front-end internship tasks) · [mini-projects](https://github.com/nurlancoder/mini-projects) (small JavaScript and Python programs)
+
+## Open source
+
+- [**100LinesOfPythonCode**](https://github.com/sumanth-0/100LinesOfPythonCode/pull/1776): added a screenshot text extractor built with Tesseract OCR (merged)
+
 ## Toolbox
 
 **Frontend** &nbsp; React · Next.js · TypeScript · Tailwind CSS · Redux Toolkit · Vite<br>
