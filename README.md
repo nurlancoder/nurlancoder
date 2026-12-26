@@ -20,18 +20,33 @@ Frontend developer from Azerbaijan working with React, Next.js and TypeScript. I
 
 In 2026 my team placed in the top 5 of 112 in the cybersecurity track of Digital Challenge Azerbaijan, and KMD (an NEC company) confirmed and fixed a subdomain takeover I reported. I also write the **TechFusion** newsletter and turn code into ASCII art on Instagram.
 
-## Selected work
+## Live projects
+
+**SAYN Analyzer** is on the Chrome Web Store with 240+ users and a 4.9 rating from 29 reviews (December 2026).
+
+| Project | What it is | Built with | Code |
+|:--|:--|:--|:--|
+| [**SAYN Analyzer**](https://sayn-analyzer.vercel.app) | Chrome extension for Instagram follower analytics. No backend: data stays in your browser · [Install](https://chromewebstore.google.com/detail/aielpkkbjencbaeihlkcjjkhhjnfjfof) | JavaScript, Manifest V3 | [Docs](https://github.com/nurlancoder/SAYN-Analyzer) |
+| [**Plainfold**](https://plainfold-lilac.vercel.app) | Local-first Markdown workspace with graph, tasks and canvas views (product site) | TypeScript, Rust, Tauri | Private |
+| [**SecureLearn**](https://securelearn-ten.vercel.app) | 18 hands-on SQLi, XSS, CSRF and SSRF labs that run in the browser | Next.js, TypeScript | Private |
+| [**SocialOps Agent**](https://socialops-agent-three.vercel.app) | Instagram DM agent that sorts messages and routes orders. The live demo uses simple rules in place of Gemini | Next.js, Express, Gemini, Firestore | [Repo](https://github.com/nurlancoder/socialops-agent) |
+| [**CyberCell Simulator**](https://cybercell-simulator.vercel.app) | MITRE ATT&CK tactics and techniques as an interactive matrix | React, D3, Express | [Repo](https://github.com/nurlancoder/CyberCell-Simulator) |
+| [**Serpy**](https://serpy-drab.vercel.app) | Browser snake survival game: one player against 45 bots | TypeScript, WebSocket | Private |
+| [**DevTools Hub**](https://devtools-hub-eta.vercel.app) | 13 everyday developer tools on one page, from Base64 to UUIDs | JavaScript | [Repo](https://github.com/nurlancoder/SAYN-Tools-Hub) |
+| [**SAYN Store**](https://sayn-store.vercel.app) | Catalog and cart for my own accessories shop, with orders over Instagram | JavaScript | [Repo](https://github.com/nurlancoder/SAYN-aksesuar) |
+| [**CyberQuiz**](https://cyberquiz-eight-liard.vercel.app) | Cybersecurity knowledge quiz in Azerbaijani | JavaScript | [Repo](https://github.com/nurlancoder/CyberQuiz) |
+| [**IDBridge**](https://idbridge.vercel.app) | Alternative credit score concept for small businesses, built for the IDDA hackathon | React, Tailwind CSS | [Repo](https://github.com/nurlancoder/IDBridge) |
+
+## More code
 
 | Project | What it is | Built with |
 |:--|:--|:--|
 | [**SecureBank**](https://github.com/nurlancoder/SecureBank) | Bank transfer API that first demonstrates race conditions, TOCTOU and IDOR, then fixes them and proves it with tests | ASP.NET Core 8, PostgreSQL, JWT |
-| [**SAYN Analyzer**](https://github.com/nurlancoder/SAYN-Analyzer) | Chrome extension for Instagram follower analytics. No backend: data stays in your browser · [Install](https://chromewebstore.google.com/detail/aielpkkbjencbaeihlkcjjkhhjnfjfof) | JavaScript, Manifest V3 |
 | [**Hotspothc**](https://github.com/nurlancoder/Hotspothc) | Wi-Fi hotspot manager for CachyOS with live device and traffic tracking | Go, GTK4 |
-| [**SocialOps Agent**](https://github.com/nurlancoder/socialops-agent) | Instagram DM operations agent, built for the All Things Agentic Hackathon | Express, Gemini, Firestore, Next.js |
 | [**DevLab**](https://github.com/nurlancoder/DevLab-Tasks) | Nine front-end projects, from a booking wizard to a Pong game with an AI opponent | React, Vite, Canvas |
 | [**ASCII Projects**](https://github.com/nurlancoder/ASCII-projects) | Animated roses, koi and butterflies drawn entirely with text characters | Python, JavaScript |
 
-**More code** &nbsp; [react-practice](https://github.com/nurlancoder/react-practice) (hooks, routing, Redux) · [internship-projects](https://github.com/nurlancoder/internship-projects) (front-end internship tasks) · [mini-projects](https://github.com/nurlancoder/mini-projects) (small JavaScript and Python programs)
+**Learning and practice** &nbsp; [react-practice](https://github.com/nurlancoder/react-practice) (hooks, routing, Redux) · [internship-projects](https://github.com/nurlancoder/internship-projects) (front-end internship tasks) · [mini-projects](https://github.com/nurlancoder/mini-projects) (small JavaScript and Python programs)
 
 ## Open source
 
